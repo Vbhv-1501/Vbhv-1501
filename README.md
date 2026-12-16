@@ -1,3 +1,11 @@
+<p align="center">
+    <img src="https://capsule-render.vercel.app/api?text=VAIBHAV%20PRATAP%20SINGH&animation=fadeIn&type=waving&color=0:0f0c29,100:ff003c&height=120&fontColor=ffffff" alt="Vaibhav Pratap Singh, Full Stack Web Developer in Kanpur, India"/>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=FF003C&size=28&center=true&vCenter=true&width=700&lines=Hi+I'm+Vaibhav+Pratap+Singh;Full+Stack+Developer;SEO+Strategist;Building+Real+World+Projects;Welcome+to+my+GitHub+Profile" alt="Vaibhav Pratap Singh, Full Stack Developer and SEO Strategist"/>
+</p>
+
 # Hi, I'm Vaibhav Pratap Singh 👋
 
 **Full-stack web developer from Kanpur, India.** I build and launch real websites and web platforms with PHP, JavaScript, HTML/CSS and MySQL, and I work on social media marketing and technical SEO as well. I'm currently learning React, Node.js and DSA with Java.
