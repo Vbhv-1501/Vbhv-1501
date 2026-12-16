@@ -1,7 +1,5 @@
 # Hi, I'm Vaibhav Pratap Singh 👋
 
-![Vaibhav Pratap Singh, Full Stack Web Developer in Kanpur, India](vaibhav-pratap-singh-kanpur-web-developer.jpg)
-
 **Full-stack web developer from Kanpur, India.** I build and launch real websites and web platforms with PHP, JavaScript, HTML/CSS and MySQL, and I work on social media marketing and technical SEO as well. I'm currently learning React, Node.js and DSA with Java.
 
 - 💼 Assistant IT Team Lead at Era Sky Technologies, Kanpur
