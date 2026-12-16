@@ -45,6 +45,11 @@
 ![Vaibhav's GitHub stats](https://github-readme-stats.vercel.app/api?username=Vbhv-1501&show_icons=true&theme=tokyonight)
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vbhv-1501&layout=compact&theme=tokyonight)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vbhv-1501/Vbhv-1501/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vbhv-1501/Vbhv-1501/output/github-contribution-grid-snake.svg" />
+    <img alt="Vaibhav Pratap Singh GitHub contribution snake" src="https://raw.githubusercontent.com/Vbhv-1501/Vbhv-1501/output/github-contribution-grid-snake.svg" /></picture>
+    
 ## 🌍 Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaibhav2210)
