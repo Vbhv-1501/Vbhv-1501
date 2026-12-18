@@ -62,3 +62,10 @@
 [![CodePen](https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/Vbhv-1501)
 [![Product Hunt](https://img.shields.io/badge/Product_Hunt-DA552F?style=for-the-badge&logo=producthunt&logoColor=white)](https://producthunt.com/@vbhv_1501)
 [![Topmate](https://img.shields.io/badge/Topmate-FF6B35?style=for-the-badge&logoColor=white)](https://topmate.io/vaibhav2210)
+
+
+## ✍️ Latest articles
+
+- [Vaibhav Pratap Singh on Building MERN Stack Web Apps for Small Businesses](http://dev.to/vaibhav2210/vaibhav-pratap-singh-on-building-mern-stack-web-apps-for-small-businesses-1bbe)
+- [Practical PHP and MySQL Lessons from Building Web Apps](https://vaibhavpratap.hashnode.dev/practical-php-and-mysql-lessons-from-building-web-apps-vaibhav-pratap-singh)
+- [Technical SEO Lessons from a Web Developer in Kanpur](https://hashnode.com/posts/technical-seo-lessons-from-a-web-developer-in-kanpur-vaibhav-pratap-singh/6b205126fbbca3f16d24ca62)
