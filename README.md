@@ -33,9 +33,12 @@
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [HireLane](https://github.com/Vbhv-1501/HireLane) | Recruitment and hiring marketplace platform | PHP, MySQL |
+| [HireLane](https://hirelane.rf.gd/) | Recruitment and hiring marketplace platform | PHP, MySQL |
 | [fsr-referral-program](https://github.com/Vbhv-1501/fsr-referral-program) | Gamified Telegram referral platform for Team Free Study Resources, with leaderboard, dashboard and admin panel | Next.js, Node.js, Express, PostgreSQL |
 | [Mobilewebstore](https://github.com/Vbhv-1501/Mobilewebstore) | Mobile phone e-commerce store with cart, checkout, wishlist and admin panel | PHP, MySQL |
+| Travel India | A travel project | - |
+| Interniqo | Internship and career platform co-founded by Vaibhav | - |
+| [Team Free Study Resources](https://t.me/teamfreestudyresources) | Free study resources community co-founded by Vaibhav | - |
 | [insta-iq](https://github.com/Vbhv-1501/insta-iq) | Instagram analytics and report app | React, Node.js |
 | [AyurvedamFoundation](https://github.com/Vbhv-1501/AyurvedamFoundation) | Website for the Ayurvedam Foundation | Next.js, TypeScript |
 | [predict](https://github.com/Vbhv-1501/predict) | Landing site experiment | Next.js, TypeScript |
